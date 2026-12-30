@@ -1,64 +1,86 @@
-<img src="assets/hero.svg" width="100%" alt="Manoj L" />
+<!-- Banner photo: "Layered blue mountain silhouettes" by Fabrizio Conti, Unsplash License -->
+<img src="assets/hero.webp" width="100%" alt="Manoj L, set behind a mountain ridge at night" />
 
-I build AI agents that finish real work for people, and the systems underneath them. I'm also a Project Associate at HTIC, IIT Madras, where I write real-time C++ for image-guided robotic surgery.
+<h3 align="center">I build AI agents that finish real work for people.</h3>
 
-**[HyperOrbs](https://hyperorbs.com)** &nbsp;·&nbsp; **[ImperialX](https://imperialx.io)** &nbsp;·&nbsp; **[X](https://x.com/manoj31671)** &nbsp;·&nbsp; **[Email](mailto:manoj123l288@gmail.com)**
+<p align="center">
+I also write real-time C++ for image-guided robotic surgery at HTIC, IIT Madras.
+</p>
 
-## What I'm building now
+<p align="center">
+<a href="https://hyperorbs.com"><b>HyperOrbs</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://imperialx.io"><b>ImperialX</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://x.com/manoj31671"><b>X</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="mailto:manoj123l288@gmail.com"><b>Email</b></a>
+</p>
+
+<br>
 
 ### [HyperOrbs](https://hyperorbs.com)
 
-<a href="https://hyperorbs.com"><img src="assets/hyperorbs.svg" width="100%" alt="Scattered dots flow into an orb and come out as a tidy grid" /></a>
+**Say it once. It gets done.** One assistant for your day and your work: plans, lists, bills and payments. Out now for Mac and PC, with iPhone and Android next.
 
-**Say it once. It gets done.** One assistant for your day and your work: plans, lists, bills and payments, finished while you keep chatting. Out now for Mac and PC, with iPhone and Android next.
+<a href="https://hyperorbs.com">
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="assets/hyperorbs.webp">
+<img src="assets/hyperorbs-motion.webp" width="100%" alt="HyperOrbs on a computer and a phone. On the phone it settles a film with a friend, makes a packing list and fills in a payment." />
+</picture>
+</a>
 
-<sub>Go · Swift · Kotlin · Rust</sub>
+<br><br>
 
 ### [Sally, at ImperialX](https://imperialx.io)
 
-<a href="https://imperialx.io"><img src="assets/sally.svg" width="100%" alt="A price moves up and down; the bright dots stay between two dashed limit lines" /></a>
+**An AI agent that trades stocks and crypto, only as far as you allow.** She watches the market around the clock and tells you what moved and why.
 
-**An AI agent that trades stocks and crypto inside the limits you set.** Sally watches the markets around the clock, explains what moved and why, and keeps a portfolio at the mix you chose.
+<a href="https://imperialx.io">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/sally-dark.webp">
+<img src="assets/sally-light.webp" width="100%" alt="A landscape drawn from market lines, with one price picked out in green" />
+</picture>
+</a>
 
-<sub>Go · Svelte · TypeScript · Swift · Kotlin</sub>
+<br><br>
 
 ### SpineSynth
 
-<img src="assets/spinesynth.svg" width="100%" alt="Random noise on the left turns into a spine on the right" />
+**3D spine CT scans of patients who don't exist.** A diffusion model, trained from scratch on public scans, that turns noise into a spine with the disease you name. Research in progress.
 
-**Synthetic 3D spine CT scans for a named disease.** A latent diffusion model trained from scratch on public CT data, with a matching vertebra mask for each volume. Every scan it makes is marked synthetic. Research in progress.
+<picture>
+<source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/spinesynth-dark.webp">
+<source media="(prefers-reduced-motion: reduce)" srcset="assets/spinesynth-light.webp">
+<source media="(prefers-color-scheme: dark)" srcset="assets/spinesynth-dark-motion.webp">
+<img src="assets/spinesynth-light-motion.webp" width="100%" alt="Illustration: a cloud of noise settles into a translucent spine" />
+</picture>
 
-<sub>Python · PyTorch · MONAI</sub>
+<br>
 
-## Open source
+### Open source
 
-- **[archive-launch-film](https://github.com/paradox974333/archive-launch-film)**: a Claude Code skill that makes cinematic launch films from public-domain archive footage.
-- **[WhatsApp business agent](https://github.com/paradox974333/whatsappautomation-easy-setup)**: replies to customers, captures leads and books meetings. Self-host it with Docker and make it yours by editing one file.
+**[archive-launch-film](https://github.com/paradox974333/archive-launch-film)** &nbsp; A Claude Code skill that makes cinematic launch films from public-domain archive footage.
 
-## Work
+**[WhatsApp business agent](https://github.com/paradox974333/whatsappautomation-easy-setup)** &nbsp; Replies to customers, captures leads and books meetings. Make it yours by editing one file.
 
-| Where | Role | When |
-|:--|:--|:--|
-| **HTIC, IIT Madras** | Project Associate, image-guided robotic systems | Jun 2026 to now |
-| **ImperialX** | AI Systems Developer, freelance | Aug 2025 to now |
-| **HTIC, IIT Madras** | Project Intern, image-guided robotic systems | Feb to May 2026 |
+### Work
 
-B.Tech in Computer Science, Dayananda Sagar University, 2026.
+**HTIC, IIT Madras** &nbsp; Project Associate, image-guided robotic systems. June 2026 to now, after an internship from February.
+
+**ImperialX** &nbsp; AI Systems Developer, freelance. August 2025 to now.
+
+**Dayananda Sagar University** &nbsp; B.Tech in Computer Science, 2026.
 
 <details>
-<summary><b>Earlier projects and tools</b></summary>
-<br/>
+<summary>Tools and earlier projects</summary>
+<br>
 
-- **Real-time tracking for image-guided robotics**: low-latency perception and tracking in C++ and OpenCV.
-- **3D medical visualization**: real-time rendering of large medical datasets with Qt, VTK and OpenGL.
-- **Neural transliteration**: a Seq2Seq model, built and deployed.
-- **NASA Space Apps Challenge 2024**: a scientific visualization platform, built with a team.
+**Languages** &nbsp; C++, Go, Python, TypeScript, Swift, Kotlin, Rust, Java, C#
 
-**Tools I use**
+**AI and vision** &nbsp; PyTorch, MONAI, OpenCV
 
-- **Languages:** C++, Go, Python, TypeScript, Swift, Kotlin, Rust, Java, C#
-- **AI and vision:** PyTorch, MONAI, OpenCV
-- **Backend and data:** Node.js, Express, GraphQL, MongoDB, MySQL, Docker, Linux, Google Cloud
-- **Desktop and 3D:** Qt, VTK, OpenGL, CMake
+**Backend and data** &nbsp; Node.js, Express, GraphQL, MongoDB, MySQL, Docker, Linux, Google Cloud
+
+**Desktop and 3D** &nbsp; Qt, VTK, OpenGL, CMake
+
+**Earlier** &nbsp; Real-time tracking for image-guided robotics in C++ and OpenCV. 3D rendering of large medical datasets with Qt and VTK. A deployed Seq2Seq transliteration model. A scientific visualization platform for NASA Space Apps 2024.
 
 </details>
