@@ -8,6 +8,7 @@ I also write real-time C++ for image-guided robotic surgery at HTIC, IIT Madras.
 </p>
 
 <p align="center">
+<a href="https://paradox974333.github.io"><b>Portfolio</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="https://hyperorbs.com"><b>HyperOrbs</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="https://imperialx.io"><b>ImperialX</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="https://x.com/manoj31671"><b>X</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
